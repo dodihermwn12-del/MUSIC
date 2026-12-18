@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090f1d"><title>Blocky Beats — 3D Music Player</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<main class="app">
+<header class="top"><div class="brand"><div class="logo">♫</div><div><b>BLOCKY BEATS</b><small>3D music player • no ads</small></div></div><div class="status"><i></i> AD-FREE</div></header>
+<section class="layout">
+<section class="visual">
+<div class="tag">YOUR 3D MUSIC COMPANION <span>DRAG TO ROTATE</span></div>
+<div class="avatar-stage" id="avatarStage"><div id="threeMount"></div><div class="loading" id="loading">Loading 3D character…</div>
+<div class="scene-tools"><button id="danceBtn" title="Dance">♫ Dance</button><button id="waveBtn" title="Wave">👋 Wave</button><button id="resetBtn" title="Reset view">↺</button></div>
+<div class="sound-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="track-info"><div><h1 id="trackTitle">Pilih musikmu</h1><p id="trackArtist">Tambahkan file audio untuk mulai</p></div><button class="like" id="likeBtn">♡</button></div>
+<div class="progress-wrap"><input id="seek" type="range" min="0" max="1000" value="0"><div class="times"><span id="currentTime">0:00</span><span id="duration">0:00</span></div></div>
+<div class="controls"><button id="shuffleBtn" class="small-control">⤨</button><button id="prevBtn" class="control">|◀</button><button id="playBtn" class="play">▶</button><button id="nextBtn" class="control">▶|</button><button id="repeatBtn" class="small-control">↻</button></div>
+<div class="volume"><span>◖</span><input id="volume" type="range" min="0" max="1" step=".01" value=".8"><span>◗</span></div>
+</section>
+<aside class="playlist"><div class="playlist-head"><div><div class="tag">YOUR LIBRARY</div><h2>Playlist</h2></div><label class="add-btn">＋ Tambah musik<input id="filePicker" type="file" accept="audio/*" multiple hidden></label></div>
+<div class="dropzone" id="dropzone">Tarik file musik ke sini atau tekan <b>Tambah musik</b>.<small>Audio diputar langsung dari perangkatmu.</small></div>
+<div class="list-head"><span>TRACK</span><span>WAKTU</span></div><div id="trackList" class="track-list"><div class="empty">Belum ada lagu.<br>Tambahkan file audio dari perangkatmu.</div></div>
+<div class="auto-next"><span class="auto-icon">⟳</span><div><b>Auto next aktif</b><small>Lagu berikutnya diputar otomatis saat lagu selesai.</small></div><span class="toggle"></span></div>
+</aside></section><footer>Blocky Beats · Karakter 3D interaktif · Tanpa iklan</footer><audio id="audio" preload="metadata"></audio>
+</main><script type="module" src="app.js"></script></body></html>
